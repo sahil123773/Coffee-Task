@@ -1,0 +1,197 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Header css start */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    padding: 5px;
+    gap: 10px;
+}
+
+header img {
+    width: 24px;
+    height: 24px;
+}
+
+.para p {
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.logo {
+    padding-top: 0;
+}
+
+/* Header css over */
+
+/* Section-1 Css */
+#first {
+    padding: 20px;
+    padding-top: 0;
+    background-color: #efece7;
+}
+
+.coffee-header {
+    padding-left: 132px;
+    width: 54%;
+}
+
+.coffee-header h1 {
+    text-transform: uppercase;
+    font-size: 30px;
+}
+
+.coffee-header p {
+    text-transform: uppercase;
+    font-size: 16px;
+
+
+}
+
+.colors {
+    background-color: #6f4e37;
+}
+
+button {
+    text-transform: uppercase;
+    border-radius: 5px;
+    border: 1px solid white;
+    width: 20%;
+    cursor: pointer;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+}
+
+.main-section {
+    display: flex;
+}
+
+/* Section-1 css over */
+
+/* Section-2 css start */
+#second h2 {
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 24px
+}
+
+.right-paragrpah h1 {
+    margin: 25px 0 -10px 0;
+    text-transform: uppercase;
+    font-size: 30px;
+}
+
+#second>p {
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 16px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.round-image img {
+    border-radius: 50%;
+}
+
+.promotion-section {
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    gap: 200px;
+    padding-left: 229px;
+}
+
+
+.right-paragrpah p {
+    font-size: 16px;
+    text-transform: uppercase;
+    text-align: justify;
+}
+
+/* Section-2 css over */
+
+/* Section-3 start */
+#Third {
+    background-color: #efece7;
+}
+
+#Third h2 {
+    padding: 20px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.cards {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    width: 12%;
+    height: 250px;
+    border: 1px solid black;
+    padding: 25px;
+    text-align: center;
+}
+
+.para {
+    text-transform: uppercase;
+    margin: 0;
+    text-align: left;
+    font-size: 15px;
+}
+
+/* Section-3 over */
+
+/* Section-4 start */
+
+#Fourth {
+    display: flex;
+    gap: 200px;
+
+}
+
+.About h1 {
+    margin: 0 0 10px 0;
+    padding-left: 150px;
+    padding-top: 33px;
+    text-transform: uppercase;
+}
+
+.para1 {
+    margin-top: 0;
+    text-transform: uppercase;
+    font-size: 15px;
+    padding-left: 150px;
+    max-width: 583px;
+    text-align: justify;
+}
+
+.About-image {
+    padding-top: 20px;
+    padding-right: 20px;
+}
+
+/* Section-4 over */
+
+/* Copyright section css start */
+.copyright p {
+    margin: 0;
+    padding: 5px;
+    color: white;
+    text-align: center;
+}
+
+/* Copyright css over */
